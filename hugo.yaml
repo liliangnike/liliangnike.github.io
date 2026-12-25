@@ -13,23 +13,23 @@ menu:
       name: About
       url: /about/
       weight: 10
-    - identifier: c-cpp
+    - identifier: tag-c-cpp
       name: C / C++
       url: /tags/c-cpp/
       weight: 20
-    - identifier: voip
+    - identifier: tag-voip
       name: VoIP
       url: /tags/voip/
       weight: 30
-    - identifier: qt
+    - identifier: tag-qt
       name: Qt
       url: /tags/qt/
       weight: 40
-    - identifier: linux
+    - identifier: tag-linux
       name: Embedded Linux
       url: /tags/embedded-linux/
       weight: 50
-    - identifier: posts
+    - identifier: all-posts
       name: All posts
       url: /posts/
       weight: 60
