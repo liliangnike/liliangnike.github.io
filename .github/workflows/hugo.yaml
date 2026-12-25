@@ -23,7 +23,7 @@ jobs:
   build:
     runs-on: ubuntu-latest
     env:
-      HUGO_VERSION: "0.157.0"
+      HUGO_VERSION: "0.173.1"
       TZ: Asia/Shanghai
     steps:
       - name: Checkout
@@ -54,8 +54,20 @@ jobs:
           HUGO_ENVIRONMENT: production
           HUGO_ENV: production
         run: |
-          hugo --gc --minify --baseURL "${{ steps.pages.outputs.base_url }}/"
-          test -d public && test -f public/index.html
+          set -o pipefail
+          hugo --gc --baseURL "${{ steps.pages.outputs.base_url }}/" 2>&1 | tee hugo-build.log
+          test -f public/index.html
+
+      - name: Show Hugo log on failure
+        if: failure()
+        run: |
+          echo "===== hugo-build.log ====="
+          cat hugo-build.log || true
+          if [ -f hugo-build.log ]; then
+            while IFS= read -r line; do
+              echo "::error::$line"
+            done < hugo-build.log
+          fi
 
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v5

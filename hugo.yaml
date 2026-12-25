@@ -1,9 +1,11 @@
 baseURL: "https://liliangnike.github.io/"
 title: "Shawn Li — Notes"
 theme: PaperMod
-paginate: 8
 enableRobotsTXT: true
 timeZone: Asia/Shanghai
+
+pagination:
+  pagerSize: 8
 
 menu:
   main:
@@ -51,8 +53,3 @@ params:
   socialIcons:
     - name: github
       url: "https://github.com/liliangnike"
-
-markup:
-  highlight:
-    lineNos: false
-    guessSyntax: true
