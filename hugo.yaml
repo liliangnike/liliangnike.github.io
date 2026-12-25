@@ -1,5 +1,5 @@
 baseURL: "https://liliangnike.github.io/"
-title: "Shawn Li — Notes"
+title: "liliangnike"
 theme: PaperMod
 enableRobotsTXT: true
 timeZone: Asia/Shanghai
@@ -35,7 +35,7 @@ menu:
       weight: 60
 
 params:
-  author: Shawn Li
+  author: liliangnike
   defaultTheme: auto
   ShowReadingTime: true
   ShowShareButtons: false
