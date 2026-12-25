@@ -1,0 +1,62 @@
+baseURL: "https://liliangnike.github.io/"
+languageCode: zh-cn
+title: "Shawn Li — Notes"
+theme: PaperMod
+paginate: 8
+pagination:
+  pagerSize: 8
+enableRobotsTXT: true
+timeZone: Asia/Shanghai
+
+menu:
+  main:
+    - identifier: about
+      name: About
+      url: /about/
+      weight: 10
+    - identifier: c-cpp
+      name: C / C++
+      url: /tags/c-cpp/
+      weight: 20
+    - identifier: voip
+      name: VoIP
+      url: /tags/voip/
+      weight: 30
+    - identifier: qt
+      name: Qt
+      url: /tags/qt/
+      weight: 40
+    - identifier: linux
+      name: Embedded Linux
+      url: /tags/embedded-linux/
+      weight: 50
+    - identifier: posts
+      name: All posts
+      url: /posts/
+      weight: 60
+
+params:
+  author: Shawn Li
+  defaultTheme: auto
+  ShowReadingTime: true
+  ShowShareButtons: false
+  ShowPostNavLinks: true
+  ShowBreadCrumbs: true
+  ShowCodeCopyButtons: true
+  ShowWordCount: false
+  disableThemeToggle: false
+  hideFooter: false
+  homeInfoParams:
+    Title: "Linux · C/C++ · VoIP · Qt"
+    Content: >
+      青岛。Linux 上的 C/C++ 应用层。做过 ONT 侧 VoIP，正在把协议、嵌入式 Linux 和 Qt
+      做成可对外讲的笔记。这里是学习总结，也是作品集。
+  socialIcons:
+    - name: github
+      url: "https://github.com/liliangnike"
+
+markup:
+  highlight:
+    lineNos: false
+    guessSyntax: true
+    style: github
