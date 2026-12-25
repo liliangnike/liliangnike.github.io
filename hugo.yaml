@@ -1,8 +1,7 @@
 baseURL: "https://liliangnike.github.io/"
 languageCode: zh-cn
 title: "Shawn Li — Notes"
-theme: PaperMod
-paginate: 8
+theme: ["PaperMod"]
 pagination:
   pagerSize: 8
 enableRobotsTXT: true
@@ -59,4 +58,3 @@ markup:
   highlight:
     lineNos: false
     guessSyntax: true
-    style: github

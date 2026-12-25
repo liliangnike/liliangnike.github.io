@@ -29,7 +29,6 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v7
         with:
-          submodules: recursive
           fetch-depth: 0
 
       - name: Setup Pages
@@ -43,6 +42,12 @@ jobs:
           tar -C "${RUNNER_TEMP}" -xzf "${RUNNER_TEMP}/hugo.tar.gz"
           sudo mv "${RUNNER_TEMP}/hugo" /usr/local/bin/hugo
           hugo version
+
+      - name: Ensure PaperMod theme
+        run: |
+          rm -rf themes/PaperMod
+          git clone --depth=1 https://github.com/adityatelange/hugo-PaperMod.git themes/PaperMod
+          test -f themes/PaperMod/theme.toml
 
       - name: Build
         env:
