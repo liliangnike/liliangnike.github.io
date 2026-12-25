@@ -1,11 +1,16 @@
 baseURL: "https://liliangnike.github.io/"
-languageCode: zh-cn
 title: "Shawn Li — Notes"
 theme: ["PaperMod"]
 pagination:
   pagerSize: 8
 enableRobotsTXT: true
 timeZone: Asia/Shanghai
+defaultContentLanguage: zh
+languages:
+  zh:
+    locale: zh-CN
+    label: 中文
+    weight: 1
 
 menu:
   main:
